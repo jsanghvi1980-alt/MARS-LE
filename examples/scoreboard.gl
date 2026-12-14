@@ -1,0 +1,7 @@
+        SCOREI R1, R0, 21
+        SAVE   R1, [R0+10]
+        FETCH  R2, [R0+10]
+        SCOREI R3, R0, 7
+        SWITCH R4, R2, R3
+        SHOW   R4, 0
+        WHISTLE

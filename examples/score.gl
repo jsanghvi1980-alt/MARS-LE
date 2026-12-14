@@ -1,0 +1,8 @@
+        SCOREI R1, R0, 5
+        SCOREI R2, R0, 0
+goal:   PASS   R2, R2, R1
+        SCOREI R1, R1, -1
+        CHECK  R1, R0, done
+        RUN    goal
+done:   SHOW   R2, 0
+        WHISTLE

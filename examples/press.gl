@@ -1,0 +1,6 @@
+        SCOREI R1, R0, 3
+again:  SHOW   R1, 0
+        SCOREI R1, R1, -1
+        CHECK  R1, R0, finish
+        RUN    again
+finish: WHISTLE

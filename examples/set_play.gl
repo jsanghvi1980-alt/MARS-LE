@@ -1,0 +1,7 @@
+        SCOREI R1, R0, 4
+        SCOREI R7, R0, 3
+        RUN    double
+        SHOW   R1, 0
+        WHISTLE
+double: PASS   R1, R1, R1
+        RETURN
